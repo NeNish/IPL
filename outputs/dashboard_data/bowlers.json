@@ -1,0 +1,244 @@
+{
+"rows": [
+{
+"player": "JJ Bumrah",
+"team": "Mumbai Indians",
+"matches": 37,
+"balls": 865,
+"wickets": 40,
+"economy": 7.23,
+"dot_pct": 41.5,
+"rva": 395.42,
+"rva_per_24": 10.97
+},
+{
+"player": "JR Hazlewood",
+"team": "Royal Challengers Bengaluru",
+"matches": 24,
+"balls": 555,
+"wickets": 34,
+"economy": 9.36,
+"dot_pct": 40.72,
+"rva": 383.12,
+"rva_per_24": 16.57
+},
+{
+"player": "SP Narine",
+"team": "Kolkata Knight Riders",
+"matches": 37,
+"balls": 864,
+"wickets": 42,
+"economy": 7.04,
+"dot_pct": 37.04,
+"rva": 341.91,
+"rva_per_24": 9.5
+},
+{
+"player": "B Kumar",
+"team": "Royal Challengers Bengaluru",
+"matches": 45,
+"balls": 1014,
+"wickets": 54,
+"economy": 8.82,
+"dot_pct": 37.87,
+"rva": 314.21,
+"rva_per_24": 7.44
+},
+{
+"player": "PJ Cummins",
+"team": "Sunrisers Hyderabad",
+"matches": 38,
+"balls": 856,
+"wickets": 42,
+"economy": 9.27,
+"dot_pct": 35.16,
+"rva": 230.7,
+"rva_per_24": 6.47
+},
+{
+"player": "Kuldeep Yadav",
+"team": "Delhi Capitals",
+"matches": 35,
+"balls": 774,
+"wickets": 40,
+"economy": 8.6,
+"dot_pct": 30.62,
+"rva": 208.89,
+"rva_per_24": 6.48
+},
+{
+"player": "JC Archer",
+"team": "Rajasthan Royals",
+"matches": 27,
+"balls": 621,
+"wickets": 35,
+"economy": 9.4,
+"dot_pct": 40.9,
+"rva": 205.52,
+"rva_per_24": 7.94
+},
+{
+"player": "KH Pandya",
+"team": "Royal Challengers Bengaluru",
+"matches": 41,
+"balls": 771,
+"wickets": 37,
+"economy": 8.16,
+"dot_pct": 28.79,
+"rva": 171.99,
+"rva_per_24": 5.35
+},
+{
+"player": "TA Boult",
+"team": "Mumbai Indians",
+"matches": 35,
+"balls": 739,
+"wickets": 38,
+"economy": 9.14,
+"dot_pct": 36.54,
+"rva": 153.04,
+"rva_per_24": 4.97
+},
+{
+"player": "Mohammed Siraj",
+"team": "Gujarat Titans",
+"matches": 46,
+"balls": 1038,
+"wickets": 50,
+"economy": 9.16,
+"dot_pct": 41.04,
+"rva": 147.83,
+"rva_per_24": 3.42
+},
+{
+"player": "L Ngidi",
+"team": "Delhi Capitals",
+"matches": 13,
+"balls": 296,
+"wickets": 17,
+"economy": 8.53,
+"dot_pct": 36.15,
+"rva": 134.57,
+"rva_per_24": 10.91
+},
+{
+"player": "CV Varun",
+"team": "Kolkata Knight Riders",
+"matches": 36,
+"balls": 798,
+"wickets": 45,
+"economy": 8.23,
+"dot_pct": 36.47,
+"rva": 127.44,
+"rva_per_24": 3.83
+},
+{
+"player": "AR Patel",
+"team": "Delhi Capitals",
+"matches": 38,
+"balls": 726,
+"wickets": 26,
+"economy": 8.16,
+"dot_pct": 29.61,
+"rva": 117.89,
+"rva_per_24": 3.9
+},
+{
+"player": "Harshit Rana",
+"team": "Kolkata Knight Riders",
+"matches": 23,
+"balls": 499,
+"wickets": 32,
+"economy": 9.58,
+"dot_pct": 37.07,
+"rva": 114.16,
+"rva_per_24": 5.49
+},
+{
+"player": "M Pathirana",
+"team": "Kolkata Knight Riders",
+"matches": 19,
+"balls": 391,
+"wickets": 26,
+"economy": 9.24,
+"dot_pct": 32.99,
+"rva": 102.9,
+"rva_per_24": 6.32
+},
+{
+"player": "Yash Dayal",
+"team": "Royal Challengers Bengaluru",
+"matches": 28,
+"balls": 582,
+"wickets": 28,
+"economy": 9.39,
+"dot_pct": 34.71,
+"rva": 101.89,
+"rva_per_24": 4.2
+},
+{
+"player": "Noor Ahmad",
+"team": "Chennai Super Kings",
+"matches": 38,
+"balls": 815,
+"wickets": 45,
+"economy": 8.29,
+"dot_pct": 31.66,
+"rva": 98.58,
+"rva_per_24": 2.9
+},
+{
+"player": "RA Jadeja",
+"team": "Rajasthan Royals",
+"matches": 40,
+"balls": 707,
+"wickets": 28,
+"economy": 8.23,
+"dot_pct": 28.15,
+"rva": 95.49,
+"rva_per_24": 3.24
+},
+{
+"player": "E Malinga",
+"team": "Sunrisers Hyderabad",
+"matches": 22,
+"balls": 486,
+"wickets": 33,
+"economy": 9.2,
+"dot_pct": 34.36,
+"rva": 91.4,
+"rva_per_24": 4.51
+},
+{
+"player": "Rashid Khan",
+"team": "Gujarat Titans",
+"matches": 44,
+"balls": 933,
+"wickets": 40,
+"economy": 8.98,
+"dot_pct": 29.58,
+"rva": 83.08,
+"rva_per_24": 2.14
+}
+],
+"meta": [
+{
+"label": "export_dashboard.py",
+"value": "\"\"\"\nStage 4 \u2014 Export dashboard datasets as JSON files: {rows, meta}.\nEach file carries this script's own source text in `meta`, so anyone reading the\ndashboard can see exactly how each number was produced.\n\"\"\"\nfrom pathlib import Path\nimport json\nimport math\nimport pandas as pd\n\nROOT = Path(__file__).resolve().parents[1]\nT = ROOT / \"outputs\" / \"tables\"\nD = ROOT / \"outputs\" / \"dashboard_data\"\nD.mkdir(parents=True, exist_ok=True)\nCODE = Path(__file__).read_text()\n\n\ndef clean(o):\n    if isinstance(o, float) and (math.isnan(o) or math.isinf(o)):\n        return None\n    if isinstance(o, dict):\n        return {k: clean(v) for k, v in o.items()}\n    if isinstance(o, list):\n        return [clean(v) for v in o]\n    return o\n\n\ndef write(name, rows, inputs):\n    meta = [{\"label\": \"export_dashboard.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": inputs},\n            {\"label\": \"Pipeline\", \"value\": \"src/etl.py -> src/models.py -> src/analytics.py -> src/export_dashboard.py\"},\n            {\"label\": \"Raw data\", \"value\": \"IPL ball-by-ball 2008-2026, github.com/ritesh-ojha/IPL-DATASET (Cricsheet-derived)\"}]\n    (D / f\"{name}.json\").write_text(json.dumps(clean({\"rows\": rows, \"meta\": meta}), indent=0))\n\n\ndef main():\n    S = json.loads((T / \"analytics_summary.json\").read_text())\n    M = json.loads((T / \"model_metrics.json\").read_text())\n    m = pd.read_parquet(ROOT / \"data\" / \"processed\" / \"matches.parquet\")\n    d = pd.read_parquet(ROOT / \"data\" / \"processed\" / \"deliveries.parquet\", columns=[\"match_id\"])\n\n    era = pd.read_csv(T / \"era_trends.csv\")\n    write(\"era\", era.to_dict(\"records\"), \"outputs/tables/era_trends.csv\")\n\n    teams = pd.read_csv(T / \"team_profiles.csv\").sort_values(\"win_pct_2024_26\", ascending=False)\n    write(\"teams\", teams.to_dict(\"records\"), \"outputs/tables/team_profiles.csv\")\n\n    # Long format for the franchise DNA heatmap\n    dna = []\n    for _, r in teams.iterrows():\n        for dept, pre in [(\"Batting\", \"bat_vs_league_\"), (\"Bowling\", \"bowl_vs_league_\")]:\n            for ph in [\"powerplay\", \"middle\", \"death\"]:\n                dna.append({\"abbr\": r.abbr, \"unit\": f\"{dept} \u00b7 {ph.capitalize()}\",\n                            \"vs_league\": r[pre + ph]})\n    write(\"dna\", dna, \"outputs/tables/team_profiles.csv (reshaped)\")\n\n    v = pd.read_csv(T / \"venue_profiles.csv\")\n    v = v[v.last_season >= 2023].sort_values(\"par_score_2023_26\", ascending=False)\n    write(\"venues\", v.to_dict(\"records\"), \"outputs/tables/venue_profiles.csv (grounds used since 2023)\")\n\n    bat = pd.read_csv(T / \"player_value_batting_2024_26.csv\").head(20)\n    write(\"batters\", bat[[\"player\", \"team\", \"matches\", \"balls\", \"runs\", \"strike_rate\", \"average\",\n                          \"rva\", \"rva_per_100\"]].to_dict(\"records\"),\n          \"outputs/tables/player_value_batting_2024_26.csv (top 20 by RVA)\")\n    bowl = pd.read_csv(T / \"player_value_bowling_2024_26.csv\").head(20)\n    write(\"bowlers\", bowl[[\"player\", \"team\", \"matches\", \"balls\", \"wickets\", \"economy\", \"dot_pct\",\n                           \"rva\", \"rva_per_24\"]].to_dict(\"records\"),\n          \"outputs/tables/player_value_bowling_2024_26.csv (top 20 by RVA)\")\n\n    rec = []\n    for r in S[\"recruitment\"]:\n        for i, t in enumerate(r[\"targets\"], 1):\n            rec.append({\"abbr\": r[\"abbr\"], \"team\": r[\"team\"], \"weakest_unit\": r[\"weakest_unit\"],\n                        \"unit_rva_per_match\": r[\"rva_per_match\"], \"rank\": i, \"player\": t[\"player\"],\n                        \"current_team\": t[\"current_team\"], \"rva_rate\": t[\"rva_rate\"],\n                        \"rate_label\": r[\"rate_label\"], \"key_stat\": t[\"key_stat\"],\n                        \"stat_label\": r[\"stat_label\"]})\n    write(\"recruit\", rec, \"outputs/tables/analytics_summary.json -> recruitment\")\n\n    cb = pd.read_csv(T / \"biggest_comebacks.csv\")\n    curves = []\n    for _, r in cb.iterrows():\n        c = S[\"comeback_curves\"][str(r.match_id)]\n        label = f\"{r.season}: {r.winner} beat {r.loser}\"\n        for ball, wp in zip(c[\"ball\"], c[\"wp\"]):\n            curves.append({\"match\": label, \"chasing_team\": c[\"chasing_team\"], \"ball\": ball,\n                           \"chase_wp\": wp})\n    write(\"wpcurves\", curves, \"outputs/tables/analytics_summary.json -> comeback_curves\")\n    write(\"comebacks\", cb.assign(match=lambda x: x.season.astype(str) + \": \" + x.winner + \" beat \" + x.loser)\n          .to_dict(\"records\"), \"outputs/tables/biggest_comebacks.csv\")\n\n    cal = pd.read_csv(T / \"wp_calibration_test.csv\")\n    cal[[\"predicted\", \"actual\"]] = (cal[[\"predicted\", \"actual\"]] * 100).round(1)\n    write(\"calibration\", cal.to_dict(\"records\"), \"outputs/tables/wp_calibration_test.csv (2025-26 test seasons)\")\n\n    wp = M[\"win_probability\"]\n    met = []\n    for model, key in [(\"Gradient boosting (chosen)\", \"gbm\"), (\"Logistic regression (baseline)\", \"logit\")]:\n        for split, sk in [(\"Validation 2023-24\", \"valid\"), (\"Test 2025-26\", \"test\")]:\n            met.append({\"model\": model, \"split\": split, **wp[f\"{key}_{sk}\"]})\n    write(\"metrics\", met, \"outputs/tables/model_metrics.json\")\n\n    toss = S[\"toss\"]\n    write(\"toss\", [{\"decision\": k, **val} for k, val in toss[\"by_decision\"].items()],\n          \"outputs/tables/analytics_summary.json -> toss\")\n\n    kpi = [{\"matches\": int(len(m)), \"deliveries\": int(len(d)), \"seasons\": int(m.season.nunique()),\n            \"first_season\": int(m.season.min()), \"last_season\": int(m.season.max()),\n            \"venues\": int(m.venue.nunique()), \"runs_per_win\": S[\"runs_per_win\"],\n            \"toss_winner_win_pct\": toss[\"toss_winner_win_pct\"], \"toss_p_value\": toss[\"p_value\"],\n            \"er_mae\": M[\"expected_runs\"][\"test_mae_remaining_runs\"],\n            \"er_baseline_mae\": M[\"expected_runs\"][\"naive_baseline_mae\"],\n            \"wp_test_brier\": wp[\"gbm_test\"][\"brier\"], \"wp_test_auc\": wp[\"gbm_test\"][\"auc\"]}]\n    write(\"kpis\", kpi, \"data/processed/*.parquet, model_metrics.json, analytics_summary.json\")\n    print(sorted(p.name for p in D.glob(\"*.json\")))\n\n\nif __name__ == \"__main__\":\n    main()\n",
+"type": "code",
+"lang": "python"
+},
+{
+"label": "Input",
+"value": "outputs/tables/player_value_bowling_2024_26.csv (top 20 by RVA)"
+},
+{
+"label": "Pipeline",
+"value": "src/etl.py -> src/models.py -> src/analytics.py -> src/export_dashboard.py"
+},
+{
+"label": "Raw data",
+"value": "IPL ball-by-ball 2008-2026, github.com/ritesh-ojha/IPL-DATASET (Cricsheet-derived)"
+}
+]
+}

@@ -1,0 +1,324 @@
+{
+"rows": [
+{
+"abbr": "RCB",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": 0.26
+},
+{
+"abbr": "RCB",
+"unit": "Batting \u00b7 Middle",
+"vs_league": 0.34
+},
+{
+"abbr": "RCB",
+"unit": "Batting \u00b7 Death",
+"vs_league": 0.9
+},
+{
+"abbr": "RCB",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": 0.46
+},
+{
+"abbr": "RCB",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": -0.19
+},
+{
+"abbr": "RCB",
+"unit": "Bowling \u00b7 Death",
+"vs_league": 0.37
+},
+{
+"abbr": "KKR",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": 0.21
+},
+{
+"abbr": "KKR",
+"unit": "Batting \u00b7 Middle",
+"vs_league": -0.2
+},
+{
+"abbr": "KKR",
+"unit": "Batting \u00b7 Death",
+"vs_league": 0.48
+},
+{
+"abbr": "KKR",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": -0.15
+},
+{
+"abbr": "KKR",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": 0.5
+},
+{
+"abbr": "KKR",
+"unit": "Bowling \u00b7 Death",
+"vs_league": 0.96
+},
+{
+"abbr": "SRH",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": 0.99
+},
+{
+"abbr": "SRH",
+"unit": "Batting \u00b7 Middle",
+"vs_league": 0.56
+},
+{
+"abbr": "SRH",
+"unit": "Batting \u00b7 Death",
+"vs_league": -0.25
+},
+{
+"abbr": "SRH",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": -0.54
+},
+{
+"abbr": "SRH",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": -0.37
+},
+{
+"abbr": "SRH",
+"unit": "Bowling \u00b7 Death",
+"vs_league": -0.04
+},
+{
+"abbr": "GT",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": -0.75
+},
+{
+"abbr": "GT",
+"unit": "Batting \u00b7 Middle",
+"vs_league": 0.21
+},
+{
+"abbr": "GT",
+"unit": "Batting \u00b7 Death",
+"vs_league": -0.49
+},
+{
+"abbr": "GT",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": 0.17
+},
+{
+"abbr": "GT",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": 0.07
+},
+{
+"abbr": "GT",
+"unit": "Bowling \u00b7 Death",
+"vs_league": -0.19
+},
+{
+"abbr": "DC",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": -0.36
+},
+{
+"abbr": "DC",
+"unit": "Batting \u00b7 Middle",
+"vs_league": -0.2
+},
+{
+"abbr": "DC",
+"unit": "Batting \u00b7 Death",
+"vs_league": 0.17
+},
+{
+"abbr": "DC",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": -0.56
+},
+{
+"abbr": "DC",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": -0.03
+},
+{
+"abbr": "DC",
+"unit": "Bowling \u00b7 Death",
+"vs_league": -0.12
+},
+{
+"abbr": "PBKS",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": 0.17
+},
+{
+"abbr": "PBKS",
+"unit": "Batting \u00b7 Middle",
+"vs_league": 0.16
+},
+{
+"abbr": "PBKS",
+"unit": "Batting \u00b7 Death",
+"vs_league": 0.87
+},
+{
+"abbr": "PBKS",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": 0.04
+},
+{
+"abbr": "PBKS",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": -0.1
+},
+{
+"abbr": "PBKS",
+"unit": "Bowling \u00b7 Death",
+"vs_league": -0.59
+},
+{
+"abbr": "RR",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": 0.67
+},
+{
+"abbr": "RR",
+"unit": "Batting \u00b7 Middle",
+"vs_league": -0.12
+},
+{
+"abbr": "RR",
+"unit": "Batting \u00b7 Death",
+"vs_league": -0.5
+},
+{
+"abbr": "RR",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": 0.3
+},
+{
+"abbr": "RR",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": -0.08
+},
+{
+"abbr": "RR",
+"unit": "Bowling \u00b7 Death",
+"vs_league": -0.17
+},
+{
+"abbr": "CSK",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": -0.59
+},
+{
+"abbr": "CSK",
+"unit": "Batting \u00b7 Middle",
+"vs_league": -0.69
+},
+{
+"abbr": "CSK",
+"unit": "Batting \u00b7 Death",
+"vs_league": -0.34
+},
+{
+"abbr": "CSK",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": 0.31
+},
+{
+"abbr": "CSK",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": 0.56
+},
+{
+"abbr": "CSK",
+"unit": "Bowling \u00b7 Death",
+"vs_league": 0.2
+},
+{
+"abbr": "LSG",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": -0.43
+},
+{
+"abbr": "LSG",
+"unit": "Batting \u00b7 Middle",
+"vs_league": -0.13
+},
+{
+"abbr": "LSG",
+"unit": "Batting \u00b7 Death",
+"vs_league": -0.52
+},
+{
+"abbr": "LSG",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": -0.1
+},
+{
+"abbr": "LSG",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": -0.25
+},
+{
+"abbr": "LSG",
+"unit": "Bowling \u00b7 Death",
+"vs_league": -0.49
+},
+{
+"abbr": "MI",
+"unit": "Batting \u00b7 Powerplay",
+"vs_league": -0.25
+},
+{
+"abbr": "MI",
+"unit": "Batting \u00b7 Middle",
+"vs_league": -0.0
+},
+{
+"abbr": "MI",
+"unit": "Batting \u00b7 Death",
+"vs_league": -0.13
+},
+{
+"abbr": "MI",
+"unit": "Bowling \u00b7 Powerplay",
+"vs_league": 0.04
+},
+{
+"abbr": "MI",
+"unit": "Bowling \u00b7 Middle",
+"vs_league": -0.04
+},
+{
+"abbr": "MI",
+"unit": "Bowling \u00b7 Death",
+"vs_league": 0.23
+}
+],
+"meta": [
+{
+"label": "export_dashboard.py",
+"value": "\"\"\"\nStage 4 \u2014 Export dashboard datasets as JSON files: {rows, meta}.\nEach file carries this script's own source text in `meta`, so anyone reading the\ndashboard can see exactly how each number was produced.\n\"\"\"\nfrom pathlib import Path\nimport json\nimport math\nimport pandas as pd\n\nROOT = Path(__file__).resolve().parents[1]\nT = ROOT / \"outputs\" / \"tables\"\nD = ROOT / \"outputs\" / \"dashboard_data\"\nD.mkdir(parents=True, exist_ok=True)\nCODE = Path(__file__).read_text()\n\n\ndef clean(o):\n    if isinstance(o, float) and (math.isnan(o) or math.isinf(o)):\n        return None\n    if isinstance(o, dict):\n        return {k: clean(v) for k, v in o.items()}\n    if isinstance(o, list):\n        return [clean(v) for v in o]\n    return o\n\n\ndef write(name, rows, inputs):\n    meta = [{\"label\": \"export_dashboard.py\", \"value\": CODE, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": inputs},\n            {\"label\": \"Pipeline\", \"value\": \"src/etl.py -> src/models.py -> src/analytics.py -> src/export_dashboard.py\"},\n            {\"label\": \"Raw data\", \"value\": \"IPL ball-by-ball 2008-2026, github.com/ritesh-ojha/IPL-DATASET (Cricsheet-derived)\"}]\n    (D / f\"{name}.json\").write_text(json.dumps(clean({\"rows\": rows, \"meta\": meta}), indent=0))\n\n\ndef main():\n    S = json.loads((T / \"analytics_summary.json\").read_text())\n    M = json.loads((T / \"model_metrics.json\").read_text())\n    m = pd.read_parquet(ROOT / \"data\" / \"processed\" / \"matches.parquet\")\n    d = pd.read_parquet(ROOT / \"data\" / \"processed\" / \"deliveries.parquet\", columns=[\"match_id\"])\n\n    era = pd.read_csv(T / \"era_trends.csv\")\n    write(\"era\", era.to_dict(\"records\"), \"outputs/tables/era_trends.csv\")\n\n    teams = pd.read_csv(T / \"team_profiles.csv\").sort_values(\"win_pct_2024_26\", ascending=False)\n    write(\"teams\", teams.to_dict(\"records\"), \"outputs/tables/team_profiles.csv\")\n\n    # Long format for the franchise DNA heatmap\n    dna = []\n    for _, r in teams.iterrows():\n        for dept, pre in [(\"Batting\", \"bat_vs_league_\"), (\"Bowling\", \"bowl_vs_league_\")]:\n            for ph in [\"powerplay\", \"middle\", \"death\"]:\n                dna.append({\"abbr\": r.abbr, \"unit\": f\"{dept} \u00b7 {ph.capitalize()}\",\n                            \"vs_league\": r[pre + ph]})\n    write(\"dna\", dna, \"outputs/tables/team_profiles.csv (reshaped)\")\n\n    v = pd.read_csv(T / \"venue_profiles.csv\")\n    v = v[v.last_season >= 2023].sort_values(\"par_score_2023_26\", ascending=False)\n    write(\"venues\", v.to_dict(\"records\"), \"outputs/tables/venue_profiles.csv (grounds used since 2023)\")\n\n    bat = pd.read_csv(T / \"player_value_batting_2024_26.csv\").head(20)\n    write(\"batters\", bat[[\"player\", \"team\", \"matches\", \"balls\", \"runs\", \"strike_rate\", \"average\",\n                          \"rva\", \"rva_per_100\"]].to_dict(\"records\"),\n          \"outputs/tables/player_value_batting_2024_26.csv (top 20 by RVA)\")\n    bowl = pd.read_csv(T / \"player_value_bowling_2024_26.csv\").head(20)\n    write(\"bowlers\", bowl[[\"player\", \"team\", \"matches\", \"balls\", \"wickets\", \"economy\", \"dot_pct\",\n                           \"rva\", \"rva_per_24\"]].to_dict(\"records\"),\n          \"outputs/tables/player_value_bowling_2024_26.csv (top 20 by RVA)\")\n\n    rec = []\n    for r in S[\"recruitment\"]:\n        for i, t in enumerate(r[\"targets\"], 1):\n            rec.append({\"abbr\": r[\"abbr\"], \"team\": r[\"team\"], \"weakest_unit\": r[\"weakest_unit\"],\n                        \"unit_rva_per_match\": r[\"rva_per_match\"], \"rank\": i, \"player\": t[\"player\"],\n                        \"current_team\": t[\"current_team\"], \"rva_rate\": t[\"rva_rate\"],\n                        \"rate_label\": r[\"rate_label\"], \"key_stat\": t[\"key_stat\"],\n                        \"stat_label\": r[\"stat_label\"]})\n    write(\"recruit\", rec, \"outputs/tables/analytics_summary.json -> recruitment\")\n\n    cb = pd.read_csv(T / \"biggest_comebacks.csv\")\n    curves = []\n    for _, r in cb.iterrows():\n        c = S[\"comeback_curves\"][str(r.match_id)]\n        label = f\"{r.season}: {r.winner} beat {r.loser}\"\n        for ball, wp in zip(c[\"ball\"], c[\"wp\"]):\n            curves.append({\"match\": label, \"chasing_team\": c[\"chasing_team\"], \"ball\": ball,\n                           \"chase_wp\": wp})\n    write(\"wpcurves\", curves, \"outputs/tables/analytics_summary.json -> comeback_curves\")\n    write(\"comebacks\", cb.assign(match=lambda x: x.season.astype(str) + \": \" + x.winner + \" beat \" + x.loser)\n          .to_dict(\"records\"), \"outputs/tables/biggest_comebacks.csv\")\n\n    cal = pd.read_csv(T / \"wp_calibration_test.csv\")\n    cal[[\"predicted\", \"actual\"]] = (cal[[\"predicted\", \"actual\"]] * 100).round(1)\n    write(\"calibration\", cal.to_dict(\"records\"), \"outputs/tables/wp_calibration_test.csv (2025-26 test seasons)\")\n\n    wp = M[\"win_probability\"]\n    met = []\n    for model, key in [(\"Gradient boosting (chosen)\", \"gbm\"), (\"Logistic regression (baseline)\", \"logit\")]:\n        for split, sk in [(\"Validation 2023-24\", \"valid\"), (\"Test 2025-26\", \"test\")]:\n            met.append({\"model\": model, \"split\": split, **wp[f\"{key}_{sk}\"]})\n    write(\"metrics\", met, \"outputs/tables/model_metrics.json\")\n\n    toss = S[\"toss\"]\n    write(\"toss\", [{\"decision\": k, **val} for k, val in toss[\"by_decision\"].items()],\n          \"outputs/tables/analytics_summary.json -> toss\")\n\n    kpi = [{\"matches\": int(len(m)), \"deliveries\": int(len(d)), \"seasons\": int(m.season.nunique()),\n            \"first_season\": int(m.season.min()), \"last_season\": int(m.season.max()),\n            \"venues\": int(m.venue.nunique()), \"runs_per_win\": S[\"runs_per_win\"],\n            \"toss_winner_win_pct\": toss[\"toss_winner_win_pct\"], \"toss_p_value\": toss[\"p_value\"],\n            \"er_mae\": M[\"expected_runs\"][\"test_mae_remaining_runs\"],\n            \"er_baseline_mae\": M[\"expected_runs\"][\"naive_baseline_mae\"],\n            \"wp_test_brier\": wp[\"gbm_test\"][\"brier\"], \"wp_test_auc\": wp[\"gbm_test\"][\"auc\"]}]\n    write(\"kpis\", kpi, \"data/processed/*.parquet, model_metrics.json, analytics_summary.json\")\n    print(sorted(p.name for p in D.glob(\"*.json\")))\n\n\nif __name__ == \"__main__\":\n    main()\n",
+"type": "code",
+"lang": "python"
+},
+{
+"label": "Input",
+"value": "outputs/tables/team_profiles.csv (reshaped)"
+},
+{
+"label": "Pipeline",
+"value": "src/etl.py -> src/models.py -> src/analytics.py -> src/export_dashboard.py"
+},
+{
+"label": "Raw data",
+"value": "IPL ball-by-ball 2008-2026, github.com/ritesh-ojha/IPL-DATASET (Cricsheet-derived)"
+}
+]
+}

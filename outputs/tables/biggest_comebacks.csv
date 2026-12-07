@@ -1,0 +1,9 @@
+match_id,season,winner,loser,chasing_side_won,winner_low_wp,venue,date
+1254111,2021,Rajasthan Royals,Punjab Kings,False,0.4,Dubai International Cricket Stadium,2021-09-21
+1359504,2023,Gujarat Titans,Lucknow Super Giants,False,0.4,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,2023-04-22
+1359487,2023,Kolkata Knight Riders,Gujarat Titans,True,0.6,Narendra Modi Stadium,2023-04-09
+548355,2012,Mumbai Indians,Chennai Super Kings,True,1.0,Wankhede Stadium,2012-05-06
+392225,2009,Rajasthan Royals,Mumbai Indians,False,1.3,Kingsmead,2009-05-14
+1473468,2025,Punjab Kings,Kolkata Knight Riders,False,1.5,Maharaja Yadavindra Singh International Cricket Stadium,2025-04-15
+1426269,2024,Rajasthan Royals,Kolkata Knight Riders,True,1.6,Eden Gardens,2024-04-16
+1175372,2019,Kolkata Knight Riders,Royal Challengers Bengaluru,True,1.8,M Chinnaswamy Stadium,2019-04-05
